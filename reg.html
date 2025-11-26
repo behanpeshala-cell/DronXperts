@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRONEXPERTS Register</title>
+  <link rel="stylesheet" href="reg.css">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Background Video -->
+  <div class="video-bg">
+    <video autoplay muted loop playsinline>
+      <source src="video1.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <!-- Register Form -->
+  <div class="register-container">
+    <form class="register-box" action="login.html" method="post">
+      <h2>Create Account</h2>
+      <p>Register to join DRONEXPERTS</p>
+
+      <div class="input-box">
+        <i class='bx bx-user'></i>
+        <input type="text" required>
+        <label>Full Name</label>
+      </div>
+
+      <div class="input-box">
+        <i class='bx bx-envelope'></i>
+        <input type="email" required>
+        <label>Email</label>
+      </div>
+
+      <div class="input-box">
+        <i class='bx bx-lock-alt'></i>
+        <input type="password" required>
+        <label>Password</label>
+      </div>
+
+      <div class="input-box">
+        <i class='bx bx-lock'></i>
+        <input type="password" required>
+        <label>Confirm Password</label>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+
+      <div class="login-link">
+        <p>Already have an account? <a href="login.html">Login</a></p>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
